@@ -1,0 +1,49 @@
+services:
+  api:
+    build:
+      context: .
+      args:
+        VERICLAIM_FEATURES: ${VERICLAIM_FEATURES:-base}
+    image: vericlaim-ai:local
+    pull_policy: never
+    environment:
+      VERICLAIM_DATABASE: /app/runtime/vericlaim.sqlite3
+      VERICLAIM_DEMO_ENABLED: ${VERICLAIM_DEMO_ENABLED:-true}
+      VERICLAIM_VISION_WEIGHTS: ${VERICLAIM_VISION_WEIGHTS:-}
+      VERICLAIM_OCR_ENABLED: ${VERICLAIM_OCR_ENABLED:-false}
+      VERICLAIM_RAG_MODEL: ${VERICLAIM_RAG_MODEL:-}
+      VERICLAIM_API_TOKEN: ${VERICLAIM_API_TOKEN:-}
+      VERICLAIM_LLM_PROVIDER: ${VERICLAIM_LLM_PROVIDER:-off}
+      VERICLAIM_LLM_MODEL: ${VERICLAIM_LLM_MODEL:-}
+      VERICLAIM_LLM_URL: ${VERICLAIM_LLM_URL:-http://127.0.0.1:11434/v1}
+      VERICLAIM_LLM_API_KEY: ${VERICLAIM_LLM_API_KEY:-}
+      VERICLAIM_LLM_ALLOW_EXTERNAL: ${VERICLAIM_LLM_ALLOW_EXTERNAL:-false}
+    volumes:
+      - claim-data:/app/runtime
+      - ./models:/app/models:ro
+    ports:
+      - "127.0.0.1:${VERICLAIM_API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  ui:
+    image: vericlaim-ai:local
+    pull_policy: never
+    command: ["streamlit", "run", "frontend/app.py", "--server.address=0.0.0.0", "--server.headless=true"]
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      VERICLAIM_API_URL: http://api:8000
+      VERICLAIM_API_TOKEN: ${VERICLAIM_API_TOKEN:-}
+    ports:
+      - "127.0.0.1:${VERICLAIM_UI_PORT:-8501}:8501"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+volumes:
+  claim-data:

@@ -1,0 +1,46 @@
+{
+  "dataset": "VehiDE v1 / Kaggle",
+  "license_as_listed": "Apache 2.0",
+  "official_annotations": {
+    "train": {
+      "images": 11621,
+      "regions": {
+        "be_den": 2324,
+        "mat_bo_phan": 2370,
+        "mop_lom": 4709,
+        "rach": 4546,
+        "thung": 2006,
+        "tray_son": 12267,
+        "vo_kinh": 1824
+      },
+      "invalid_polygons": 1
+    },
+    "official_validation": {
+      "images": 2324,
+      "regions": {
+        "be_den": 458,
+        "mat_bo_phan": 448,
+        "mop_lom": 972,
+        "rach": 963,
+        "thung": 417,
+        "tray_son": 2380,
+        "vo_kinh": 397
+      },
+      "invalid_polygons": 0
+    }
+  },
+  "converted_labels": {
+    "be_den": "broken_light",
+    "mat_bo_phan": "missing_parts",
+    "mop_lom": "dent",
+    "rach": "tear",
+    "thung": "puncture",
+    "tray_son": "paint_damage",
+    "vo_kinh": "broken_glass"
+  },
+  "split_candidates": {
+    "train": 9436,
+    "val": 1646,
+    "test": 2324
+  }
+}

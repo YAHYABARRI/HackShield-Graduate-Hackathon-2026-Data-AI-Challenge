@@ -1,0 +1,701 @@
+{
+  "claim_id": "CLM-SYN-001",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-575097f51e38458faca0daef1edde3a4",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claim.json#inventaire",
+      "claim": "Inventaire des pièces acceptées.",
+      "confidence": 1.0,
+      "kind": "intake",
+      "agent": "intake",
+      "source_file": "claim.json",
+      "location": "inventaire",
+      "value": {
+        "roles": [
+          "contract",
+          "estimate",
+          "photo"
+        ],
+        "fixture": true,
+        "count": 4
+      },
+      "timestamp": "2026-12-09T21:25:55.219658Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-85d718d3de2144a080a1c5b926169b9c",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#dossier",
+      "claim": "Fichier validé et empreinte calculée.",
+      "confidence": 1.0,
+      "kind": "attachment",
+      "agent": "intake",
+      "source_file": "policies.json",
+      "location": "dossier",
+      "value": {
+        "sha256": "e4baece76ca257844e89d302fc11dea98f87ab2b77a39cb4dcfa99248739d2d9",
+        "size": 222
+      },
+      "timestamp": "2026-12-09T21:25:55.219658Z",
+      "attributes": {
+        "source_projection": true,
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-9c2c727969f84e0a82628d220a5b754d",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#dossier",
+      "claim": "Fichier validé et empreinte calculée.",
+      "confidence": 1.0,
+      "kind": "attachment",
+      "agent": "intake",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "dossier",
+      "value": {
+        "sha256": "15416552dc8be7a37df9050a4774c3445b5caedd4727353c1066ea6f1fd57500",
+        "size": 932
+      },
+      "timestamp": "2026-12-09T21:25:55.219658Z",
+      "attributes": {
+        "source_projection": false,
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-e653dba3643c4e0aafc96104350dcd92",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg#dossier",
+      "claim": "Fichier validé et empreinte calculée.",
+      "confidence": 1.0,
+      "kind": "attachment",
+      "agent": "intake",
+      "source_file": "damage-left-side.svg",
+      "location": "dossier",
+      "value": {
+        "sha256": "03aa8c99f0cdc1b504bebef5ece87b74e827a89b36994b53ad68b03324c00b06",
+        "size": 1611
+      },
+      "timestamp": "2026-12-09T21:25:55.219658Z",
+      "attributes": {
+        "source_projection": false,
+        "document_id": "30985de0b477404d914f998ead01b516",
+        "role": "photo"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-eaebb8ea56f7428abf13985ffd927f26",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#dossier",
+      "claim": "Fichier validé et empreinte calculée.",
+      "confidence": 1.0,
+      "kind": "attachment",
+      "agent": "intake",
+      "source_file": "repair-estimate.txt",
+      "location": "dossier",
+      "value": {
+        "sha256": "490d89f63885bc4236071b5000667a1e3bbd11e0a3cb1e3133f9274ba3d898db",
+        "size": 199
+      },
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {
+        "source_projection": false,
+        "document_id": "ed952775b7864a798726279f23149a2c",
+        "role": "estimate"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-ad4ca6567ddf464784f43306672b6338",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/policy_id",
+      "claim": "policy_id renseigné dans la déclaration.",
+      "confidence": 1.0,
+      "kind": "policy_id",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/policy_id",
+      "value": "POL-SYN-AUTO-001",
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-043598345efc4e639e946597bfb987db",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/incident/date",
+      "claim": "incident_date renseigné dans la déclaration.",
+      "confidence": 1.0,
+      "kind": "incident_date",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/incident/date",
+      "value": "2026-11-17",
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-286c37d767ac44e89fc248be7fdc5947",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/incident/type",
+      "claim": "incident_type renseigné dans la déclaration.",
+      "confidence": 1.0,
+      "kind": "incident_type",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/incident/type",
+      "value": "collision",
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-f36beab972ca4fc6a0449da5bb433825",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/incident/description",
+      "claim": "description renseigné dans la déclaration.",
+      "confidence": 1.0,
+      "kind": "description",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/incident/description",
+      "value": "Lateral impact while parking.",
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-9532f04a5f604e5780f0eaf306e3a47b",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/estimated_amount_eur",
+      "claim": "estimated_amount_eur renseigné dans la déclaration.",
+      "confidence": 1.0,
+      "kind": "estimated_amount_eur",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/estimated_amount_eur",
+      "value": 1850.0,
+      "timestamp": "2026-12-09T21:25:55.220656Z",
+      "attributes": {},
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-7c37820e70b049a6844ff770cd053416",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/policy_id",
+      "claim": "policy_id indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "policy_id",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/policy_id",
+      "value": "POL-SYN-AUTO-001",
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-258316b0385b4e73b183e632b12d2ef7",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/product",
+      "claim": "product indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "product",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/product",
+      "value": "auto-premium",
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-6bd409af280541988cb8a6ecbea9f06e",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/effective_from",
+      "claim": "effective_from indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "effective_from",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/effective_from",
+      "value": "2026-01-01",
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-d063c34bd0094bf3874d357e49ecbf49",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/effective_to",
+      "claim": "effective_to indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "effective_to",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/effective_to",
+      "value": "2026-12-31",
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-40a723145866408691b0dbaab79b6242",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/coverage",
+      "claim": "coverage indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "coverage",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/coverage",
+      "value": [
+        "collision_damage",
+        "theft",
+        "glass"
+      ],
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-5c938bace0084af0a41275101852505a",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "policies.json#/0/deductible_eur",
+      "claim": "deductible_eur indiqué dans la police.",
+      "confidence": 1.0,
+      "kind": "deductible_eur",
+      "agent": "document",
+      "source_file": "policies.json",
+      "location": "/0/deductible_eur",
+      "value": 300.0,
+      "timestamp": "2026-12-09T21:25:55.222739Z",
+      "attributes": {
+        "document_id": "75455ea350bf469db0c9023f5929c147",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-32fa4f70fa6745fb97a78df80fb812c8",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#page 1, ligne 3",
+      "claim": "model extrait du document.",
+      "confidence": 1.0,
+      "kind": "model",
+      "agent": "document",
+      "source_file": "repair-estimate.txt",
+      "location": "page 1, ligne 3",
+      "value": "modele fictif VC-01",
+      "timestamp": "2026-12-09T21:25:55.223735Z",
+      "attributes": {
+        "excerpt": "Vehicule: modele fictif VC-01",
+        "extraction_engine": "text",
+        "document_id": "ed952775b7864a798726279f23149a2c",
+        "role": "estimate"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-0a1b5967d21c412b87ecd00fe01a40e1",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#page 1, ligne 4",
+      "claim": "declared_damage extrait du document.",
+      "confidence": 1.0,
+      "kind": "declared_damage",
+      "agent": "document",
+      "source_file": "repair-estimate.txt",
+      "location": "page 1, ligne 4",
+      "value": [
+        "aile avant gauche et portiere avant gauche"
+      ],
+      "timestamp": "2026-12-09T21:25:55.223735Z",
+      "attributes": {
+        "excerpt": "Zone: aile avant gauche et portiere avant gauche",
+        "extraction_engine": "text",
+        "document_id": "ed952775b7864a798726279f23149a2c",
+        "role": "estimate"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-49c297fe66254fa1a6f7fe21b9c82f78",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#page 1, ligne 5",
+      "claim": "estimate_amount extrait du document.",
+      "confidence": 1.0,
+      "kind": "estimate_amount",
+      "agent": "document",
+      "source_file": "repair-estimate.txt",
+      "location": "page 1, ligne 5",
+      "value": 1850.0,
+      "timestamp": "2026-12-09T21:25:55.224660Z",
+      "attributes": {
+        "excerpt": "Montant total TTC: 1850 EUR",
+        "extraction_engine": "text",
+        "document_id": "ed952775b7864a798726279f23149a2c",
+        "role": "estimate"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-965c99d8570f499e8149365b55f1b122",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#page 1, ligne 6",
+      "claim": "quote_date extrait du document.",
+      "confidence": 1.0,
+      "kind": "quote_date",
+      "agent": "document",
+      "source_file": "repair-estimate.txt",
+      "location": "page 1, ligne 6",
+      "value": "2026-11-18",
+      "timestamp": "2026-12-09T21:25:55.224660Z",
+      "attributes": {
+        "excerpt": "Date du devis: 2026-11-18",
+        "extraction_engine": "text",
+        "document_id": "ed952775b7864a798726279f23149a2c",
+        "role": "estimate"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-a6d6a0f8520344d0b2c50cd08c0270f7",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/incident/type",
+      "claim": "Catégories et repères présents dans la déclaration.",
+      "confidence": 0.9,
+      "kind": "narrative",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/incident/type",
+      "value": {
+        "types": [
+          "collision"
+        ],
+        "damages": [],
+        "zones": [],
+        "vehicles": [],
+        "chronology_markers": [],
+        "ambiguities": []
+      },
+      "timestamp": "2026-12-09T21:25:55.231179Z",
+      "attributes": {
+        "origin_id": "ev-286c37d767ac44e89fc248be7fdc5947"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-d9e228edb70a4caca29ebb52bc0eb087",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "form",
+      "source_ref": "claims.json#/0/incident/description",
+      "claim": "Catégories et repères présents dans la déclaration.",
+      "confidence": 0.9,
+      "kind": "narrative",
+      "agent": "declaration",
+      "source_file": "claims.json",
+      "location": "/0/incident/description",
+      "value": {
+        "types": [
+          "collision"
+        ],
+        "damages": [],
+        "zones": [
+          "lateral"
+        ],
+        "vehicles": [],
+        "chronology_markers": [],
+        "ambiguities": []
+      },
+      "timestamp": "2026-12-09T21:25:55.231179Z",
+      "attributes": {
+        "origin_id": "ev-f36beab972ca4fc6a0449da5bb433825"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-db8b82059da34fc0ae69a1ce994f186f",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt#page 1, ligne 4",
+      "claim": "Catégories et repères présents dans la déclaration.",
+      "confidence": 0.9,
+      "kind": "narrative",
+      "agent": "declaration",
+      "source_file": "repair-estimate.txt",
+      "location": "page 1, ligne 4",
+      "value": {
+        "types": [],
+        "damages": [],
+        "zones": [
+          "left",
+          "front"
+        ],
+        "vehicles": [],
+        "chronology_markers": [],
+        "ambiguities": []
+      },
+      "timestamp": "2026-12-09T21:25:55.232182Z",
+      "attributes": {
+        "origin_id": "ev-0a1b5967d21c412b87ecd00fe01a40e1"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-4bfb74d3bee94f588d371f2764ca835f",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg#dossier",
+      "claim": "Empreinte SHA-256 de l’illustration officielle.",
+      "confidence": 1.0,
+      "kind": "photo_fingerprint",
+      "agent": "vision",
+      "source_file": "damage-left-side.svg",
+      "location": "dossier",
+      "value": {
+        "sha256": "03aa8c99f0cdc1b504bebef5ece87b74e827a89b36994b53ad68b03324c00b06",
+        "dhash": null
+      },
+      "timestamp": "2026-12-09T21:25:55.226659Z",
+      "attributes": {
+        "document_id": "30985de0b477404d914f998ead01b516",
+        "role": "photo"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-9f7d4818d61546fdb8533b9cab6e32ca",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg#svg/text[2]",
+      "claim": "Légende lue dans l’illustration synthétique officielle.",
+      "confidence": 1.0,
+      "kind": "fixture_legend",
+      "agent": "vision",
+      "source_file": "damage-left-side.svg",
+      "location": "svg/text[2]",
+      "value": "Zone a analyser : portiere avant gauche",
+      "timestamp": "2026-12-09T21:25:55.226659Z",
+      "attributes": {
+        "synthetic_annotation": true,
+        "document_id": "30985de0b477404d914f998ead01b516",
+        "role": "photo"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-705e9bc6a424409d88075f590bf56bb6",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#page 1, ligne 3",
+      "claim": "Passage contractuel C-01.",
+      "confidence": 1.0,
+      "kind": "clause",
+      "agent": "contract",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "page 1, ligne 3",
+      "value": {
+        "clause_id": "C-01",
+        "kind": "collision",
+        "page": 1,
+        "end_page": 1,
+        "title": "Collision damage",
+        "passage": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event."
+      },
+      "timestamp": "2026-12-09T21:25:55.233693Z",
+      "attributes": {
+        "retrieval_ranks": {
+          "collision": 1,
+          "evidence_requirement": 3,
+          "fraud_review": 3
+        },
+        "retrieval_backend": "bm25",
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-3a33dad56f6a490e82cd216c4d0b1a78",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#page 1, ligne 7",
+      "claim": "Passage contractuel C-02.",
+      "confidence": 1.0,
+      "kind": "clause",
+      "agent": "contract",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "page 1, ligne 7",
+      "value": {
+        "clause_id": "C-02",
+        "kind": "mechanical_exclusion",
+        "page": 1,
+        "end_page": 1,
+        "title": "Mechanical failure",
+        "passage": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage."
+      },
+      "timestamp": "2026-12-09T21:25:55.233693Z",
+      "attributes": {
+        "retrieval_ranks": {
+          "collision": 2,
+          "deductible": 2
+        },
+        "retrieval_backend": "bm25",
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-08a42f5c1a624f3e8307731c170956db",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#page 1, ligne 11",
+      "claim": "Passage contractuel C-03.",
+      "confidence": 1.0,
+      "kind": "clause",
+      "agent": "contract",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "page 1, ligne 11",
+      "value": {
+        "clause_id": "C-03",
+        "kind": "evidence_requirement",
+        "page": 1,
+        "end_page": 1,
+        "title": "Evidence requirement",
+        "passage": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review."
+      },
+      "timestamp": "2026-12-09T21:25:55.233693Z",
+      "attributes": {
+        "retrieval_ranks": {
+          "evidence_requirement": 1,
+          "fraud_review": 2
+        },
+        "retrieval_backend": "bm25",
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-110723d1a69b43c6bdc3b2e4ea5edd5f",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#page 1, ligne 15",
+      "claim": "Passage contractuel C-04.",
+      "confidence": 1.0,
+      "kind": "clause",
+      "agent": "contract",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "page 1, ligne 15",
+      "value": {
+        "clause_id": "C-04",
+        "kind": "fraud_review",
+        "page": 1,
+        "end_page": 1,
+        "title": "Fraud review",
+        "passage": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud."
+      },
+      "timestamp": "2026-12-09T21:25:55.233693Z",
+      "attributes": {
+        "retrieval_ranks": {
+          "deductible": 3,
+          "evidence_requirement": 2,
+          "fraud_review": 1
+        },
+        "retrieval_backend": "bm25",
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    },
+    {
+      "evidence_id": "ev-feb97e9412f74295a46e1207aaf2f425",
+      "claim_id": "CLM-SYN-001",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#page 1, ligne 19",
+      "claim": "Passage contractuel C-05.",
+      "confidence": 1.0,
+      "kind": "clause",
+      "agent": "contract",
+      "source_file": "auto-policy-synthetic.md",
+      "location": "page 1, ligne 19",
+      "value": {
+        "clause_id": "C-05",
+        "kind": "deductible",
+        "page": 1,
+        "end_page": 1,
+        "title": "Deductible",
+        "passage": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount."
+      },
+      "timestamp": "2026-12-09T21:25:55.233693Z",
+      "attributes": {
+        "retrieval_ranks": {
+          "collision": 3,
+          "deductible": 1
+        },
+        "retrieval_backend": "bm25",
+        "document_id": "8274a748f9ed40d69090c85a836f7066",
+        "role": "contract"
+      },
+      "status": "validated"
+    }
+  ],
+  "fraud": {
+    "score": 0.0,
+    "score_100": 0,
+    "risk": "low",
+    "signals": [],
+    "indicators": []
+  },
+  "consistency": {
+    "status": "consistent",
+    "issues": [],
+    "findings": []
+  }
+}

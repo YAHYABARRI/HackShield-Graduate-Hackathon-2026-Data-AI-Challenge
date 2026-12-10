@@ -1,0 +1,5 @@
+claim_id,expected,actual,expected_route,actual_route,expected_risk,risk,risk_score,required_clauses,cited_clauses,required_clauses_cited,valid_citations,estimated_amount_eur,duration_ms,reasons,failed_agents
+CLM-SYN-001,covered,covered,automatic,automatic,low,low,0,"['C-01', 'C-05']","['C-01', 'C-05']",True,14,1550.0,16.33,"['covered_collision', 'deductible']",[]
+CLM-SYN-002,human_review,human_review,human_review,human_review,unknown,unknown,0,['C-03'],['C-03'],True,2,,6.93,['invalid_input'],[]
+CLM-SYN-003,human_review,human_review,fraud_review,fraud_review,high,high,95,"['C-01', 'C-04']","['C-01', 'C-04']",True,8,,11.76,"['amount_mismatch', 'quote_before_incident', 'photo_reuse', 'coverage_context', 'fraud_procedure']",[]
+CLM-SYN-004,not_covered,not_covered,automatic,automatic,low,low,0,['C-02'],['C-02'],True,6,,4.74,['mechanical_exclusion'],[]

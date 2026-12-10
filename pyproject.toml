@@ -1,0 +1,35 @@
+[project]
+name = "vericlaim"
+version = "1.0.0"
+description = "Evidence-first motor claim triage"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "pydantic>=2.10,<3",
+    "python-multipart>=0.0.20,<1", "python-dotenv>=1,<2", "httpx>=0.28,<1",
+    "pymupdf>=1.25,<2", "pillow>=11,<13", "numpy>=1.26,<3",
+    "opencv-python-headless>=4.10,<5", "reportlab>=4.2,<5", "defusedxml>=0.7,<1",
+    "rank-bm25>=0.2.2,<1"
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.44,<2"]
+vision = ["ultralytics>=8.3,<9", "pyyaml>=6,<7", "pandas==2.3.3", "matplotlib==3.10.8"]
+ocr = [
+    "paddleocr>=3,<4", "paddlepaddle>=3,<4", "faiss-cpu==1.12.0; sys_platform == 'win32'",
+    "scikit-learn==1.7.2; sys_platform == 'win32'"
+]
+rag = [
+    "llama-index-core>=0.12,<1", "llama-index-vector-stores-faiss>=0.3,<1", "sentence-transformers>=3,<6",
+    "faiss-cpu==1.12.0; sys_platform == 'win32'", "faiss-cpu>=1.9,<2; sys_platform != 'win32'",
+    "sqlalchemy==2.0.44; sys_platform == 'win32'"
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "jsonschema>=4,<5", "scikit-learn>=1.6,<2", "matplotlib==3.10.8"]
+
+[tool.uv]
+environments = ["sys_platform == 'win32'", "sys_platform == 'linux'", "sys_platform == 'darwin'"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

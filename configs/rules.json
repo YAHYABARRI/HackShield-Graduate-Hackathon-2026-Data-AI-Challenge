@@ -1,0 +1,21 @@
+{
+  "moderate": 30,
+  "high": 60,
+  "estimate_relative_gap": 0.35,
+  "estimate_minimum_gap_eur": 250,
+  "photo_hash_distance": 5,
+  "rules": {
+    "plate_mismatch": {"weight": 45, "severity": "high", "group": "identity"},
+    "policy_mismatch": {"weight": 40, "severity": "high", "group": "identity"},
+    "incident_date_mismatch": {"weight": 40, "severity": "high", "group": "chronology"},
+    "date_order": {"weight": 30, "severity": "high", "group": "chronology"},
+    "before_coverage": {"weight": 20, "severity": "moderate", "group": "chronology"},
+    "amount_mismatch": {"weight": 40, "severity": "high", "group": "finance"},
+    "quote_before_incident": {"weight": 30, "severity": "high", "group": "chronology"},
+    "photo_reuse": {"weight": 25, "severity": "moderate", "group": "photos"},
+    "damage_mismatch": {"weight": 25, "severity": "high", "group": "damage"},
+    "estimate_damage_mismatch": {"weight": 20, "severity": "high", "group": "damage"},
+    "narrative_conflict": {"weight": 20, "severity": "high", "group": "damage"},
+    "same_claim_photo": {"weight": 0, "severity": "moderate", "group": "photos"}
+  }
+}

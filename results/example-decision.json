@@ -1,0 +1,59 @@
+{
+  "claim_id": "CLM-SYN-001",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud_score": 0.0,
+  "eligible_amount_eur": 1550.0,
+  "citations": [
+    "ev-705e9bc6a424409d88075f590bf56bb6",
+    "ev-40a723145866408691b0dbaab79b6242",
+    "ev-6bd409af280541988cb8a6ecbea9f06e",
+    "ev-d063c34bd0094bf3874d357e49ecbf49",
+    "ev-043598345efc4e639e946597bfb987db",
+    "ev-7c37820e70b049a6844ff770cd053416",
+    "ev-ad4ca6567ddf464784f43306672b6338",
+    "ev-f36beab972ca4fc6a0449da5bb433825",
+    "ev-9f7d4818d61546fdb8533b9cab6e32ca",
+    "ev-a6d6a0f8520344d0b2c50cd08c0270f7",
+    "ev-d9e228edb70a4caca29ebb52bc0eb087",
+    "ev-49c297fe66254fa1a6f7fe21b9c82f78",
+    "ev-5c938bace0084af0a41275101852505a",
+    "ev-feb97e9412f74295a46e1207aaf2f425"
+  ],
+  "clause_ids": [
+    "C-01",
+    "C-05"
+  ],
+  "confidence": 0.9,
+  "needs_human_review": false,
+  "reasons": [
+    {
+      "code": "covered_collision",
+      "text": "La collision déclarée relève de la garantie souscrite et la date est dans la période de couverture.",
+      "evidence_ids": [
+        "ev-705e9bc6a424409d88075f590bf56bb6",
+        "ev-40a723145866408691b0dbaab79b6242",
+        "ev-6bd409af280541988cb8a6ecbea9f06e",
+        "ev-d063c34bd0094bf3874d357e49ecbf49",
+        "ev-043598345efc4e639e946597bfb987db",
+        "ev-7c37820e70b049a6844ff770cd053416",
+        "ev-ad4ca6567ddf464784f43306672b6338",
+        "ev-f36beab972ca4fc6a0449da5bb433825",
+        "ev-9f7d4818d61546fdb8533b9cab6e32ca",
+        "ev-a6d6a0f8520344d0b2c50cd08c0270f7",
+        "ev-d9e228edb70a4caca29ebb52bc0eb087"
+      ]
+    },
+    {
+      "code": "deductible",
+      "text": "Devis de 1850 EUR et franchise de 300 EUR.",
+      "evidence_ids": [
+        "ev-49c297fe66254fa1a6f7fe21b9c82f78",
+        "ev-5c938bace0084af0a41275101852505a",
+        "ev-feb97e9412f74295a46e1207aaf2f425"
+      ]
+    }
+  ],
+  "actions": [],
+  "explanation": "Le dossier relève de la garantie analysée. La collision déclarée relève de la garantie souscrite et la date est dans la période de couverture. Devis de 1850 EUR et franchise de 300 EUR."
+}

@@ -1,0 +1,34 @@
+{
+  "task": "instance_segmentation",
+  "split": "test",
+  "split_images": {
+    "train": 36,
+    "val": 12,
+    "test": 12
+  },
+  "classes": [
+    "broken_light",
+    "missing_parts",
+    "dent",
+    "tear",
+    "puncture",
+    "paint_damage",
+    "broken_glass"
+  ],
+  "imgsz": 256,
+  "device": "cpu",
+  "training_epochs": 4,
+  "seed": 42,
+  "checkpoint_sha256": "c48f87d0b075a6c35e13bd8ab209a51109f7ba1da11a282720c7bc4f63c94a98",
+  "metrics": {
+    "metrics/precision(B)": 0.001232139236786466,
+    "metrics/recall(B)": 0.18614718614718614,
+    "metrics/mAP50(B)": 0.0009561712581391109,
+    "metrics/mAP50-95(B)": 0.0003783637137877569,
+    "metrics/precision(M)": 0.0005883033189841709,
+    "metrics/recall(M)": 0.17316017316017315,
+    "metrics/mAP50(M)": 0.0005190325206246396,
+    "metrics/mAP50-95(M)": 7.370477032930315e-05,
+    "fitness": 0.00045206848411706005
+  }
+}

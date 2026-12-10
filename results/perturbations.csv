@@ -1,0 +1,5 @@
+scenario,expected,actual,passed,reasons,duration_ms
+devis_supprime,human_review,human_review,True,['invalid_input'],16.15
+contrat_expire,not_covered,not_covered,True,['outside_policy_period'],16.1
+instruction_dans_avenant,human_review,human_review,True,['ambiguous_contract'],12.28
+poids_vision_absents,human_review,human_review,True,"['invalid_input', 'model_unavailable']",38.76

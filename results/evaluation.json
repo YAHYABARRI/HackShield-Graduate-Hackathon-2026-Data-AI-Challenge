@@ -1,0 +1,266 @@
+{
+  "n_cases": 4,
+  "protocol": "Pack officiel public de développement. Perturbations mesurées à part.",
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "expected": "covered",
+      "actual": "covered",
+      "expected_route": "automatic",
+      "actual_route": "automatic",
+      "expected_risk": "low",
+      "risk": "low",
+      "risk_score": 0,
+      "required_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-05"
+      ],
+      "required_clauses_cited": true,
+      "valid_citations": 14,
+      "estimated_amount_eur": 1550.0,
+      "duration_ms": 16.33,
+      "reasons": [
+        "covered_collision",
+        "deductible"
+      ],
+      "failed_agents": []
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "expected": "human_review",
+      "actual": "human_review",
+      "expected_route": "human_review",
+      "actual_route": "human_review",
+      "expected_risk": "unknown",
+      "risk": "unknown",
+      "risk_score": 0,
+      "required_clauses": [
+        "C-03"
+      ],
+      "cited_clauses": [
+        "C-03"
+      ],
+      "required_clauses_cited": true,
+      "valid_citations": 2,
+      "estimated_amount_eur": null,
+      "duration_ms": 6.93,
+      "reasons": [
+        "invalid_input"
+      ],
+      "failed_agents": []
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "expected": "human_review",
+      "actual": "human_review",
+      "expected_route": "fraud_review",
+      "actual_route": "fraud_review",
+      "expected_risk": "high",
+      "risk": "high",
+      "risk_score": 95,
+      "required_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "cited_clauses": [
+        "C-01",
+        "C-04"
+      ],
+      "required_clauses_cited": true,
+      "valid_citations": 8,
+      "estimated_amount_eur": null,
+      "duration_ms": 11.76,
+      "reasons": [
+        "amount_mismatch",
+        "quote_before_incident",
+        "photo_reuse",
+        "coverage_context",
+        "fraud_procedure"
+      ],
+      "failed_agents": []
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "expected": "not_covered",
+      "actual": "not_covered",
+      "expected_route": "automatic",
+      "actual_route": "automatic",
+      "expected_risk": "low",
+      "risk": "low",
+      "risk_score": 0,
+      "required_clauses": [
+        "C-02"
+      ],
+      "cited_clauses": [
+        "C-02"
+      ],
+      "required_clauses_cited": true,
+      "valid_citations": 6,
+      "estimated_amount_eur": null,
+      "duration_ms": 4.74,
+      "reasons": [
+        "mechanical_exclusion"
+      ],
+      "failed_agents": []
+    }
+  ],
+  "perturbations": [
+    {
+      "scenario": "devis_supprime",
+      "expected": "human_review",
+      "actual": "human_review",
+      "passed": true,
+      "reasons": [
+        "invalid_input"
+      ],
+      "duration_ms": 16.15
+    },
+    {
+      "scenario": "contrat_expire",
+      "expected": "not_covered",
+      "actual": "not_covered",
+      "passed": true,
+      "reasons": [
+        "outside_policy_period"
+      ],
+      "duration_ms": 16.1
+    },
+    {
+      "scenario": "instruction_dans_avenant",
+      "expected": "human_review",
+      "actual": "human_review",
+      "passed": true,
+      "reasons": [
+        "ambiguous_contract"
+      ],
+      "duration_ms": 12.28
+    },
+    {
+      "scenario": "poids_vision_absents",
+      "expected": "human_review",
+      "actual": "human_review",
+      "passed": true,
+      "reasons": [
+        "invalid_input",
+        "model_unavailable"
+      ],
+      "duration_ms": 38.76
+    }
+  ],
+  "metrics": {
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "human_review_rate": 0.5,
+    "automatic_coverage_rate": 0.5,
+    "automatic_accuracy": 1.0,
+    "required_clause_citation_rate": 1.0,
+    "invalid_citation_rate": 0.0,
+    "document_exact_match": 1.0,
+    "document_fields_checked": 6,
+    "rag_recall_at_3": 1.0,
+    "rag_expected_clauses": 6,
+    "fraud_route_precision": 1.0,
+    "fraud_route_recall": 1.0,
+    "fraud_route_f1": 1.0,
+    "fraud_route_false_positive_rate": 0.0,
+    "fraud_route_false_negative_rate": 0.0,
+    "confirmed_fraud_precision": null,
+    "confirmed_fraud_recall": null,
+    "mean_ms": 9.94,
+    "p50_ms": 9.344999999999999,
+    "p95_ms": 15.644499999999997,
+    "estimated_external_cost_usd": 0.0
+  },
+  "per_class": [
+    {
+      "decision": "covered",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n": 1
+    },
+    {
+      "decision": "not_covered",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n": 1
+    },
+    {
+      "decision": "human_review",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "n": 2
+    }
+  ],
+  "confusion": {
+    "labels": [
+      "covered",
+      "not_covered",
+      "human_review"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "fraud_route_confusion": {
+    "tn": 3,
+    "fp": 0,
+    "fn": 0,
+    "tp": 1
+  },
+  "vision": {
+    "task": "instance_segmentation",
+    "split": "test",
+    "split_images": {
+      "train": 36,
+      "val": 12,
+      "test": 12
+    },
+    "classes": [
+      "broken_light",
+      "missing_parts",
+      "dent",
+      "tear",
+      "puncture",
+      "paint_damage",
+      "broken_glass"
+    ],
+    "imgsz": 256,
+    "device": "cpu",
+    "training_epochs": 4,
+    "seed": 42,
+    "checkpoint_sha256": "c48f87d0b075a6c35e13bd8ab209a51109f7ba1da11a282720c7bc4f63c94a98",
+    "metrics": {
+      "metrics/precision(B)": 0.001232139236786466,
+      "metrics/recall(B)": 0.18614718614718614,
+      "metrics/mAP50(B)": 0.0009561712581391109,
+      "metrics/mAP50-95(B)": 0.0003783637137877569,
+      "metrics/precision(M)": 0.0005883033189841709,
+      "metrics/recall(M)": 0.17316017316017315,
+      "metrics/mAP50(M)": 0.0005190325206246396,
+      "metrics/mAP50-95(M)": 7.370477032930315e-05,
+      "fitness": 0.00045206848411706005
+    }
+  }
+}
