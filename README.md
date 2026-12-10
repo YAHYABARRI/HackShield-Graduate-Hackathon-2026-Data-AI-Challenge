@@ -124,8 +124,9 @@ Le pack de développement public donne **4/4 décisions et 4/4 routages attendus
 - [Mesures JSON](results/evaluation.json), [décisions CSV](results/evaluation.csv) et [perturbations CSV](results/perturbations.csv).
 - [Décision d’exemple](results/example-decision.json) et [EvidenceStore correspondant](results/example-evidence-store.json).
 - [Matrice de confusion](results/confusion-matrix.png) et [distribution des risques](results/risk-scores.png).
+- [Rapport de soutenance PDF](output/pdf/vericlaim-rapport-public.pdf).
 
-Régénérez le rapport avec `uv run python -m scripts.report`. Chaque option `--member "Nom" "courriel"` renseigne une ligne du tableau d’équipe. Les captures sont régénérables avec `uv run --with playwright python -m scripts.capture` sur une instance de démonstration isolée.
+Régénérez le rapport du dépôt avec `uv run python -m scripts.report --public`. Les captures sont régénérables avec `uv run --with playwright python -m scripts.capture` sur une instance de démonstration isolée.
 
 Le pack public sert à vérifier la conformité au scénario. Sa taille et sa disponibilité pendant le développement empêchent d’en déduire les performances sur des dossiers réels. Aucune vérité terrain de fraude confirmée n’est fournie. Les SVG officiels sont traités à partir de leurs légendes, avec provenance explicite. Le prototype prend automatiquement position sur les garanties et clauses contrôlées décrites dans la documentation technique. Les autres contrats, avenants et cas ambigus sont transmis à un gestionnaire.
 
@@ -141,4 +142,6 @@ Le pack public sert à vérifier la conformité au scénario. Sa taille et sa di
 | `results/` | Sorties, graphiques et captures synthétiques mesurés |
 | `contracts/`, `data/` | Contrat d’interface et cas officiels conservés |
 
-Références des organisateurs • [Sujet](BRIEF.md), [Architecture](ARCHITECTURE.md), [Grille de notation](EVALUATION.md), [Guide d’évaluation](EVALUATOR_GUIDE.md), [Résultats attendus](RESULTS_EXPECTATIONS.md), [Données et confidentialité](DATASETS.md), [Checklist](SUBMISSION.md) et [Branches](COLLABORATION.md). Travail réalisé sur la branche d’équipe `BRANCH_SQUAD_BANAKIL`.
+Les consignes communiquées par e-mail prévoient la revue du projet sur la branche d’équipe du fork GitHub.
+
+Références des organisateurs • [Sujet](BRIEF.md), [Architecture](ARCHITECTURE.md), [Grille de notation](EVALUATION.md), [Guide d’évaluation](EVALUATOR_GUIDE.md), [Résultats attendus](RESULTS_EXPECTATIONS.md), [Données et confidentialité](DATASETS.md) et [Checklist](SUBMISSION.md).

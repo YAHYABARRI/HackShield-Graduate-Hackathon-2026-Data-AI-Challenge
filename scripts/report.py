@@ -76,9 +76,14 @@ def generate(result_dir: Path, destination: Path, team: str, members: list[tuple
         p("VeriClaim AI", COVER), p("Analyse et triage de sinistres automobiles", SECTION),
         Spacer(1, 12),
         p("Rapport de soutenance", HEADING), p("9 décembre 2026 · Équipe " + team, SMALL),
-        Spacer(1, 25),
-        table(["Équipe", "Membres", "Adresses électroniques"],
-              [(team, name, email) for name, email in members], [133, 168, WIDTH - 301]),
+    ]
+    if members:
+        elements.extend([
+            Spacer(1, 25),
+            table(["Équipe", "Membres", "Adresses électroniques"],
+                  [(team, name, email) for name, email in members], [133, 168, WIDTH - 301]),
+        ])
+    elements.extend([
         Spacer(1, 22),
         p("Résumé exécutif", HEADING),
         p("VeriClaim rapproche la déclaration, le contrat, les justificatifs et les observations visuelles. "
@@ -88,7 +93,7 @@ def generate(result_dir: Path, destination: Path, team: str, members: list[tuple
         p("Le banc d’évaluation mesure la conformité au jeu de développement des organisateurs. "
           "Il permet de reproduire le parcours et de localiser les écarts sans utiliser de dossiers clients."),
         PageBreak(),
-    ]
+    ])
     elements += page("SYSTÈME", "Du dossier à la décision")
     elements += [
         p("Objectif métier", HEADING),
@@ -220,11 +225,16 @@ def generate(result_dir: Path, destination: Path, team: str, members: list[tuple
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=ROOT / "results")
-    parser.add_argument("--output", type=Path, default=ROOT / "output/pdf/vericlaim-rapport-hackshield.pdf")
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--team", default="SQUAD BANAKIL")
-    parser.add_argument("--member", nargs=2, metavar=("NOM", "EMAIL"), action="append")
+    cover = parser.add_mutually_exclusive_group()
+    cover.add_argument("--public", action="store_true", help="Omet le tableau nominatif")
+    cover.add_argument("--member", nargs=2, metavar=("NOM", "EMAIL"), action="append")
     args = parser.parse_args()
-    generate(args.results, args.output, args.team, args.member or [("À compléter", "À compléter")])
+    filename = "vericlaim-rapport-public.pdf" if args.public else "vericlaim-rapport-hackshield.pdf"
+    output = args.output or ROOT / "output/pdf" / filename
+    members = [] if args.public else args.member or [("À compléter", "À compléter")]
+    generate(args.results, output, args.team, members)
 
 
 if __name__ == "__main__":
